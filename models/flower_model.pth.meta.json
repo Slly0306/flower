@@ -1,0 +1,25 @@
+{
+  "format": "flower-web-v1",
+  "model_name": "custom_cnn",
+  "class_names": [
+    "daisy",
+    "dandelion",
+    "rose",
+    "sunflower",
+    "tulip"
+  ],
+  "best_acc": 74.88,
+  "test_acc": 72.6,
+  "config": {
+    "model": "custom_cnn",
+    "epochs": 14,
+    "lr": 0.001,
+    "batch_size": 16,
+    "optimizer": "Adam",
+    "weight_decay": 0.0,
+    "scheduler": "step",
+    "ckpt_interval": 2,
+    "pretrained": false
+  },
+  "saved_at": "2026-12-12 19:47:06"
+}

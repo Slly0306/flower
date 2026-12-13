@@ -1,0 +1,16 @@
+# CV-1 花卉图像分类系统 · Python 依赖
+# 安装：pip install -r requirements.txt
+# 说明：torch / torchvision 请按本机是否有 NVIDIA 显卡选择对应版本：
+#   CPU 版（默认，体积小）：
+#     pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   CUDA 版（RTX/GTX 显卡，训练更快，以 CUDA 12.1 为例）：
+#     pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
+flask>=3.0
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24
+pillow>=9.0
+matplotlib>=3.6
+scikit-learn>=1.2
+onnx>=1.14

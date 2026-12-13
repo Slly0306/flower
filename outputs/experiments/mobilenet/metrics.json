@@ -1,0 +1,129 @@
+{
+  "key": "mobilenet",
+  "display_name": "MobileNetV2 + 增强",
+  "model": "mobilenet_v2",
+  "pretrained_used": true,
+  "augment": {
+    "hflip": true,
+    "random_crop": true,
+    "color_jitter": true,
+    "random_erasing": false,
+    "rotation": 15
+  },
+  "epochs": 6,
+  "batch_size": 16,
+  "lr": 0.001,
+  "optimizer": "Adam",
+  "scheduler": "StepLR(step=10,gamma=0.1)",
+  "params_m": 2.23,
+  "trainable_params_m": 2.23,
+  "best_val_acc": 89.98,
+  "test_acc": 87.46,
+  "test_loss": 0.3915,
+  "train_minutes": 14.3,
+  "history": {
+    "train_loss": [
+      0.5991,
+      0.4451,
+      0.3616,
+      0.3026,
+      0.3216,
+      0.285
+    ],
+    "train_acc": [
+      78.13,
+      83.92,
+      87.26,
+      89.64,
+      89.21,
+      90.8
+    ],
+    "val_loss": [
+      0.388,
+      0.364,
+      0.3394,
+      0.3531,
+      0.3091,
+      0.3372
+    ],
+    "val_acc": [
+      87.21,
+      88.29,
+      89.21,
+      88.91,
+      89.06,
+      89.98
+    ]
+  },
+  "confusion_matrix": [
+    [
+      97,
+      12,
+      1,
+      2,
+      2
+    ],
+    [
+      0,
+      142,
+      3,
+      4,
+      9
+    ],
+    [
+      1,
+      2,
+      92,
+      1,
+      21
+    ],
+    [
+      1,
+      6,
+      0,
+      101,
+      2
+    ],
+    [
+      2,
+      3,
+      5,
+      4,
+      133
+    ]
+  ],
+  "class_report": {
+    "daisy": {
+      "precision": 0.9604,
+      "recall": 0.8509,
+      "f1": 0.9023,
+      "support": 114
+    },
+    "dandelion": {
+      "precision": 0.8606,
+      "recall": 0.8987,
+      "f1": 0.8793,
+      "support": 158
+    },
+    "rose": {
+      "precision": 0.9109,
+      "recall": 0.7863,
+      "f1": 0.844,
+      "support": 117
+    },
+    "sunflower": {
+      "precision": 0.9018,
+      "recall": 0.9182,
+      "f1": 0.9099,
+      "support": 110
+    },
+    "tulip": {
+      "precision": 0.7964,
+      "recall": 0.9048,
+      "f1": 0.8471,
+      "support": 147
+    },
+    "macro_avg_f1": 0.8765,
+    "weighted_avg_f1": 0.8749
+  }
+}

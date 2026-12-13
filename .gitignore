@@ -1,0 +1,50 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/
+ENV/
+
+# ===== 数据集（体积较大，不入库；按 data/README.md 下载并放置）=====
+data/raw/
+
+# ===== 训练检查点（含优化器/调度器状态、体积大，可由训练重新生成；推理权重 models/*.pth 保留）=====
+outputs/checkpoints/
+
+# ===== 运行时上传目录 =====
+outputs/uploads/
+
+# ===== PPT 离线 QA 临时渲染图（保留 ppt_build/assets 素材与 slides 源文件）=====
+ppt_build/qa/
+
+# ===== 打包产物 / 压缩包 =====
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ===== 日志与临时文件 =====
+*.log
+capture_log*
+*.tmp
+*.bak
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
